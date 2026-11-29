@@ -102,7 +102,9 @@
     var ALIASES = { '': 'onboarding', 'setup': 'onboarding' };
     var rest = location.pathname.replace(/^\/app\/?/, '').replace(/\/+$/, '');
     if (!/^[a-z0-9_\-\/]*$/i.test(rest)) rest = '';
-    var screen = Object.prototype.hasOwnProperty.call(ALIASES, rest) ? ALIASES[rest] : rest;
+    // Anything else goes through the app's /app/* route (lib/appLinks.ts), which
+    // knows the screens: /app/tracks, /app/log-session, /app/import-training…
+    var screen = Object.prototype.hasOwnProperty.call(ALIASES, rest) ? ALIASES[rest] : 'app/' + rest;
 
     var ua = navigator.userAgent || '';
     var isAndroid = /android/i.test(ua);
