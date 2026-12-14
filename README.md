@@ -1,1 +1,1 @@
-Temporary hosting of launch videos for upload. Delete this branch after posting.
+Temporary branch, videos removed after posting. Safe to delete.
