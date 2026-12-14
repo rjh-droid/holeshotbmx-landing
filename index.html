@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Holeshot BMX — BMX App for Racing, Lap Times & Track Finder</title>
-  <meta name="description" content="Holeshot BMX is the BMX racing app for riders, parents and coaches. Log gate and lap times, import Sqorz race results, find BMX tracks and upcoming events, manage bike setups and compete on leaderboards. Free on Android, coming soon to iOS.">
+  <meta name="description" content="Holeshot BMX is the BMX racing app for riders, parents and coaches. Log gate and lap times, import Sqorz race results, find BMX tracks and upcoming events, manage bike setups and compete on leaderboards. Free on iPhone and Android.">
   <meta name="keywords" content="BMX app, BMX racing app, BMX race tracker, BMX lap timer, BMX gate time tracker, BMX track directory, BMX leaderboard, BMX bike setup, BMX training app, BMX performance tracker, Sqorz BMX, BMX rollout calculator, BMX frame size, BMX gear ratio, BMX tracks worldwide, BMX tracks USA, BMX tracks UK, BMX tracks Australia, BMX tracks near me, add BMX track, Sqorz import, BMX coach app, BMX parent app, UCI BMX, UCI BMX Racing, UCI BMX Supercross, BMX World Championships, BMX Worlds, UCI certified BMX track, BMX racing world cup, elite BMX racing, BMX events near me, BMX race calendar, EntryBoss, USA BMX events, BMX gate start practice">
   <meta name="author" content="Holeshot BMX">
   <meta name="robots" content="index, follow">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://holeshotbmx.com.au/">
   <meta property="og:title" content="Holeshot BMX — BMX App for Racing, Lap Times & Track Finder">
-  <meta property="og:description" content="The BMX racing app for riders, parents and coaches. Log gate and lap times, import your Sqorz results, find BMX tracks near you, and share riders with a co-parent or coach. Free on Google Play now. iOS coming soon.">
+  <meta property="og:description" content="The BMX racing app for riders, parents and coaches. Log gate and lap times, import your Sqorz results, find BMX tracks near you, and share riders with a co-parent or coach. Free on the App Store and Google Play.">
   <meta property="og:image" content="https://holeshotbmx.com.au/og-image.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Holeshot BMX — BMX Race Tracking App">
-  <meta name="twitter:description" content="Log BMX gate and lap times, import your Sqorz results, find BMX tracks near you, and compete on leaderboards. Free on Google Play now. iOS coming soon.">
+  <meta name="twitter:description" content="Log BMX gate and lap times, import your Sqorz results, find BMX tracks near you, and compete on leaderboards. Free on the App Store and Google Play.">
   <meta name="twitter:image" content="https://holeshotbmx.com.au/og-image.jpg">
   <meta name="twitter:image:alt" content="Holeshot BMX app: From Gate to Glory.">
 
@@ -41,9 +41,9 @@
     "description": "The BMX racing performance tracker for riders, parents and coaches. Log gate and lap times, import Sqorz race and training results, manage bike setups, browse hundreds of BMX tracks across Australia, NZ, US and UK, share riders with a co-parent or coach, and compete on leaderboards by age group and bike size.",
     "url": "https://holeshotbmx.com.au",
     "applicationCategory": "SportsApplication",
-    "operatingSystem": "Android",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.holeshotbmx.app",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.holeshotbmx.app",
+    "operatingSystem": "iOS, Android",
+    "installUrl": ["https://apps.apple.com/app/holeshot-bmx/id6786330800", "https://play.google.com/store/apps/details?id=com.holeshotbmx.app"],
+    "downloadUrl": ["https://apps.apple.com/app/holeshot-bmx/id6786330800", "https://play.google.com/store/apps/details?id=com.holeshotbmx.app"],
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -68,7 +68,7 @@
         "name": "What is Holeshot BMX?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Holeshot BMX is a free BMX racing performance tracking app, available now on Android (Google Play) with iOS coming soon. It lets riders, parents, and coaches log race and training times, track improvement, manage bike setups, browse hundreds of BMX tracks worldwide, and compete on leaderboards."
+          "text": "Holeshot BMX is a free BMX racing performance tracking app, available now on iPhone and iPad (App Store) and Android (Google Play). It lets riders, parents, and coaches log race and training times, track improvement, manage bike setups, browse hundreds of BMX tracks worldwide, and compete on leaderboards."
         }
       },
       {
@@ -115,7 +115,7 @@
         "name": "Is Holeshot BMX free?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Holeshot BMX is free to download on Google Play, with a free trial covering up to 4 rider profiles and unlimited sessions. After the trial, the free tier includes 1 rider profile with capped session history, and you can upgrade for more riders and full history. The iOS version is coming soon."
+          "text": "Yes. Holeshot BMX is free to download on the App Store and Google Play, with a free trial covering up to 4 rider profiles and unlimited sessions. After the trial, the free tier includes 1 rider profile with capped session history, and you can upgrade for more riders and full history."
         }
       },
       {
@@ -362,6 +362,21 @@
       font-weight: 600;
     }
 
+    .store-badges {
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+      gap: 14px; margin: 8px 0 18px;
+    }
+    .cta-section .store-badges { margin: 32px 0 18px; }
+    .store-badges a { display: inline-block; line-height: 0; }
+    .store-badges .play img { height: 64px; width: auto; margin: -6px; }
+    .store-badges a.appstore {
+      line-height: 1.15; background: #000; color: #fff; text-decoration: none;
+      border: 1px solid #a6a6a6; border-radius: 9px; padding: 7px 18px 8px; text-align: left;
+      display: inline-flex; align-items: center; gap: 10px; min-width: 156px;
+    }
+    .appstore svg { width: 22px; height: 26px; fill: #fff; flex: none; }
+    .appstore small { display: block; font-size: 10px; }
+    .appstore strong { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
     .success-msg {
       display: none;
       position: relative;
@@ -692,7 +707,7 @@
 
   <div class="badge">
     <span class="badge-dot"></span>
-    Now on Android &mdash; iOS Coming Soon
+    Now on iPhone &amp; Android
   </div>
 
   <img src="logo.png"
@@ -708,25 +723,17 @@
     Log gate times and lap times, use the BMX track finder to locate tracks near you, and see exactly where you rank.
   </p>
 
-  <p style="margin:0 0 18px;text-align:center">
-    <a href="https://play.google.com/store/apps/details?id=com.holeshotbmx.app" target="_blank" rel="noopener" style="display:inline-block;line-height:0">
-      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:60px;width:auto">
+  <div class="store-badges">
+    <a class="appstore" href="https://apps.apple.com/app/holeshot-bmx/id6786330800" target="_blank" rel="noopener" aria-label="Download on the App Store">
+      <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+      <span><small>Download on the</small><strong>App Store</strong></span>
     </a>
-  </p>
-
-  <p class="platform-note" style="margin-bottom:12px">On iPhone? Leave your email and we'll tell you the day it hits the App Store.</p>
-
-  <div class="success-msg" id="msg1">
-    🎉 You're on the list — we'll email you when the iOS app is live!
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.holeshotbmx.app" target="_blank" rel="noopener">
+      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+    </a>
   </div>
 
-  <form class="email-wrap" id="form1" onsubmit="signup(event,'msg1','form1')">
-    <input type="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address for iOS launch notification">
-    <input type="hidden" name="platform" value="ios">
-    <button class="btn" type="submit">Notify Me (iOS)</button>
-  </form>
-
-  <p class="platform-note"><strong>Android</strong> available now &nbsp;·&nbsp; <strong>iOS</strong> coming soon &nbsp;·&nbsp; No spam, ever.</p>
+  <p class="platform-note">Free to download &nbsp;·&nbsp; iPhone, iPad &amp; Android</p>
 
   <div class="scroll-cue">
     Scroll
@@ -953,7 +960,7 @@
             <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </summary>
-        <p>Holeshot BMX is a free BMX racing performance app, available now on Android with iOS coming soon. It lets riders, parents, and coaches log race and training times, track improvement over time, manage bike setups, find BMX tracks near them, and compete on leaderboards.</p>
+        <p>Holeshot BMX is a free BMX racing performance app, available now on iPhone and Android. It lets riders, parents, and coaches log race and training times, track improvement over time, manage bike setups, find BMX tracks near them, and compete on leaderboards.</p>
       </details>
 
       <details class="faq-item">
@@ -1003,7 +1010,7 @@
             <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </summary>
-        <p>Yes. Holeshot BMX is free to download on Google Play, with a free trial covering up to 4 rider profiles and unlimited sessions. After the trial, the free tier includes 1 rider profile with capped session history, and you can upgrade for more riders and full history. The iOS version is coming soon. Leave your email above to hear the day it lands on iPhone.</p>
+        <p>Yes. Holeshot BMX is free to download on the App Store and Google Play, with a free trial covering up to 4 rider profiles and unlimited sessions. After the trial, the free tier includes 1 rider profile with capped session history, and you can upgrade for more riders and full history.</p>
       </details>
 
       <details class="faq-item">
@@ -1073,29 +1080,23 @@
 <!-- ══════════════════════════════════════════════════════ CTA -->
 <section class="cta-section">
   <div class="container">
-    <p class="eyebrow">Available Now on Android</p>
+    <p class="eyebrow">Available Now on iPhone &amp; Android</p>
     <h2 class="sh">Your Next PB <span>Starts Here.</span></h2>
     <p class="body-text" style="margin:0 auto">
-      Download Holeshot BMX free on Google Play. On iPhone? Join the iOS list and we'll let you know the day it lands.
+      Download Holeshot BMX free on the App Store or Google Play.
     </p>
 
-    <p style="margin:0 0 18px;text-align:center">
-      <a href="https://play.google.com/store/apps/details?id=com.holeshotbmx.app" target="_blank" rel="noopener" style="display:inline-block;line-height:0">
-        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:60px;width:auto">
+    <div class="store-badges">
+      <a class="appstore" href="https://apps.apple.com/app/holeshot-bmx/id6786330800" target="_blank" rel="noopener" aria-label="Download on the App Store">
+        <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+        <span><small>Download on the</small><strong>App Store</strong></span>
       </a>
-    </p>
-
-  <div class="success-msg" id="msg2">
-      🎉 You're on the list — we'll email you when the iOS app is live!
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.holeshotbmx.app" target="_blank" rel="noopener">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+      </a>
     </div>
 
-    <form class="email-wrap" id="form2" onsubmit="signup(event,'msg2','form2')">
-      <input type="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address for iOS launch notification">
-      <input type="hidden" name="platform" value="ios">
-      <button class="btn" type="submit">Notify Me (iOS)</button>
-    </form>
-
-    <p class="platform-note"><strong>iOS</strong> coming soon &nbsp;·&nbsp; No spam, ever.</p>
+    <p class="platform-note">Free to download &nbsp;·&nbsp; iPhone, iPad &amp; Android</p>
   </div>
 </section>
 
@@ -1120,45 +1121,6 @@
   <p class="footer-copy">© 2026 Holeshot BMX. All rights reserved.</p>
 </footer>
 
-<script>
-  const SUPA_URL = 'https://jnomyhzrkixfjxhfsywa.supabase.co';
-  const SUPA_KEY = 'sb_publishable_KTevqp8MbLW619iW-0aUWQ_IgQLfRji';
-
-  async function signup(e, msgId, formId) {
-    e.preventDefault();
-    const form = e.target;
-    const email = form.querySelector('input[type=email]').value;
-    const platform = form.querySelector('input[name=platform]').value;
-    const btn = form.querySelector('button[type=submit]');
-    btn.textContent = 'Saving...';
-    btn.disabled = true;
-
-    try {
-      const res = await fetch(`${SUPA_URL}/rest/v1/waitlist`, {
-        method: 'POST',
-        headers: {
-          'apikey': SUPA_KEY,
-          'Authorization': `Bearer ${SUPA_KEY}`,
-          'Content-Type': 'application/json',
-          'Prefer': 'return=minimal'
-        },
-        body: JSON.stringify({ email, source: 'landing_page', platform })
-      });
-
-      if (res.ok || res.status === 409) {
-        // 409 = duplicate email, still show success
-        document.getElementById(formId).style.display = 'none';
-        document.getElementById(msgId).style.display = 'block';
-      } else {
-        throw new Error(res.status);
-      }
-    } catch {
-      btn.textContent = 'Try Again';
-      btn.disabled = false;
-      alert('Something went wrong — please try again.');
-    }
-  }
-</script>
 
 </body>
 </html>
