@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: '17 18 * * *'   # 4:17 am Brisbane, daily
   workflow_dispatch:
+    inputs:
+      ping_all:
+        description: 'Send every page to IndexNow (Bing etc.), not just changed ones'
+        type: boolean
+        default: false
   push:
     branches: ['claude/**']
     paths:
@@ -32,6 +37,8 @@ jobs:
           node-version: '22'
       - name: Build pages
         run: node scripts/build-pages.mjs
+        env:
+          INDEXNOW_ALL: ${{ inputs.ping_all && '1' || '0' }}
       - name: Commit changes
         run: |
           git add -A bmx-tracks bmx-frame-size-chart bmx-gear-ratio-calculator sitemap.xml
@@ -43,3 +50,18 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Track pages: daily rebuild from the app's data"
           git push
+          echo "PUSHED=1" >> "$GITHUB_ENV"
+      # Tell Bing and the other IndexNow engines which pages changed (live site only).
+      # The key file sits at the site root: /6e5e4e7b39e2eef3338a642258297c06.txt
+      - name: Ping IndexNow
+        if: (env.PUSHED == '1' || inputs.ping_all) && github.ref == 'refs/heads/master'
+        run: |
+          COUNT=$(node -e "console.log(require('./.indexnow-urls.json').length)")
+          if [ "$COUNT" = "0" ]; then exit 0; fi
+          if [ "$PUSHED" = "1" ]; then sleep 120; fi   # give GitHub Pages time to deploy new pages
+          node -e "
+            const urls = require('./.indexnow-urls.json');
+            fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
+              body: JSON.stringify({ host: 'holeshotbmx.com.au', key: '6e5e4e7b39e2eef3338a642258297c06', keyLocation: 'https://holeshotbmx.com.au/6e5e4e7b39e2eef3338a642258297c06.txt', urlList: urls }) })
+              .then(r => { console.log('IndexNow', r.status, urls.length, 'URLs'); if (r.status >= 400) process.exit(1); });
+          "

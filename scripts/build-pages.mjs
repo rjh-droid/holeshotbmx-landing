@@ -501,5 +501,8 @@ for (const [p, { html, index }] of pages) {
 }
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
 
+// Changed URLs for IndexNow (Bing, Yandex, Seznam…), read by the workflow.
+const changedUrls = [...pages].filter(([p, { html, index }]) => index && (process.env.INDEXNOW_ALL === '1' || oldHtml.get(p) !== html)).map(([p]) => SITE + p);
+writeFileSync(join(ROOT, '.indexnow-urls.json'), JSON.stringify(changedUrls.slice(0, 10000)));
 const indexed = [...pages.values()].filter((x) => x.index).length;
 console.log(`Built ${pages.size} pages (${indexed} in the sitemap), ${changed} changed. ${tracks.length} tracks in ${countryList.length} countries.`);
