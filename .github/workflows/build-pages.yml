@@ -1,0 +1,45 @@
+# Rebuilds the generated BMX track pages and guides (scripts/build-pages.mjs)
+# from the app's public data once a day, and commits only when a page changed.
+# A push by this workflow to master triggers the normal GitHub Pages deploy.
+# If a run fails, GitHub emails the repo owner.
+name: Build track pages
+
+on:
+  schedule:
+    - cron: '17 18 * * *'   # 4:17 am Brisbane, daily
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths:
+      - 'scripts/build-pages.mjs'
+      - '.github/workflows/build-pages.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build pages
+        run: node scripts/build-pages.mjs
+      - name: Commit changes
+        run: |
+          git add -A bmx-tracks bmx-frame-size-chart bmx-gear-ratio-calculator sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No page changed."
+            exit 0
+          fi
+          git config user.name "holeshot-pages-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Track pages: daily rebuild from the app's data"
+          git push

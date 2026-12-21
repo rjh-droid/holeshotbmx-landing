@@ -21,3 +21,10 @@ Ryan runs multiple chats and Claude Code sessions across his projects (this site
   - `.nojekyll` must stay. Without it, Jekyll skips dot-folders and `.well-known/` is never published.
   - `app/index.html`, `app/setup/index.html` and `404.html` are the **same page** (Pages has no rewrites; `404.html` catches any other `/app/...` path and shows "not found" for everything else). Edit all three together. The script reads the screen from the URL (`/app/setup` → `bmxapp://onboarding`), so the copies need no per-page edits.
   - These files change only if the Apple Team ID or the Android signing keys change.
+
+## Generated pages (track directory + guides)
+
+- `/bmx-tracks/**`, `/bmx-frame-size-chart/`, `/bmx-gear-ratio-calculator/` and `sitemap.xml` are **generated** by `scripts/build-pages.mjs` from the app's Supabase RPC `get_public_site_data()` (app repo migration 169: approved, non-private places and approved events only, no user data). **Never hand-edit them**: change the script.
+- `.github/workflows/build-pages.yml` rebuilds them daily (4:17 am Brisbane) and on pushes to `claude/**` that touch the script, and commits only when a page changed. A failing run emails the repo owner. The script refuses to publish if fewer than 300 tracks come back.
+- Generated pages share `assets/pages.css` and build their own header/footer (so they don't need the per-page footer edits above). New hand-made pages must be added to `STATIC` in the script, or the next rebuild drops them from `sitemap.xml`.
+- `llms.txt` is the plain-text summary for AI assistants: keep its facts in step with the app.

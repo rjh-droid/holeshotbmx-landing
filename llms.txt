@@ -27,6 +27,9 @@
 ## Pages
 
 - [Home and FAQ](https://holeshotbmx.com.au/): features, screenshots and common questions
+- [BMX tracks directory](https://holeshotbmx.com.au/bmx-tracks/): every public BMX track by country and state, with a page per track (address, map, track details, club links, upcoming events, nearby BMX shops). Rebuilt daily from the app's data.
+- [BMX frame size chart](https://holeshotbmx.com.au/bmx-frame-size-chart/): top tube and rider height for every BMX race frame size, 16" to 24" cruiser
+- [BMX gear ratio calculator](https://holeshotbmx.com.au/bmx-gear-ratio-calculator/): gear inches and rollout for any chainring and sprocket, with typical ranges by frame size
 - [Support](https://holeshotbmx.com.au/support/): help, data deletion and account removal
 - [Privacy Policy](https://holeshotbmx.com.au/privacy/)
 - [Terms of Service](https://holeshotbmx.com.au/terms/)
