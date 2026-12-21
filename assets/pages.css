@@ -48,6 +48,8 @@ h1, h2, h3 {
   color: var(--white);
   line-height: 1.1;
   letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 h1 { font-size: clamp(34px, 6vw, 52px); font-weight: 800; text-transform: uppercase; margin-bottom: 10px; }
 h1 em, h2 em { font-style: normal; color: var(--orange); }
@@ -79,7 +81,7 @@ p + p { margin-top: 10px; }
 
 .list { list-style: none; display: grid; gap: 10px; }
 .list li { background: var(--card-bg); border: 1px solid var(--card-bd); border-radius: 12px; padding: 12px 16px; }
-.list .name { color: var(--white); font-weight: 600; }
+.list .name { color: var(--white); font-weight: 600; overflow-wrap: anywhere; }
 .list .meta { color: var(--muted); font-size: 14px; }
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
 .tag {
