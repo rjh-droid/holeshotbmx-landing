@@ -9,8 +9,9 @@
   <meta name="author" content="Holeshot BMX">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://holeshotbmx.com.au/">
-  <link rel="icon" type="image/png" href="newIcon.png">
-  <link rel="apple-touch-icon" href="newIcon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -38,7 +39,7 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "Holeshot BMX",
-    "description": "The BMX racing performance tracker for riders, parents and coaches. Log gate and lap times, import Sqorz race and training results, manage bike setups, browse hundreds of BMX tracks across Australia, NZ, US and UK, share riders with a co-parent or coach, and compete on leaderboards by age group and bike size.",
+    "description": "The BMX racing performance tracker for riders, parents and coaches. Log gate and lap times, import Sqorz race and training results, manage bike setups, browse 700+ BMX tracks in 38 countries, share riders with a co-parent or coach, and compete on leaderboards by age group and bike size.",
     "url": "https://holeshotbmx.com.au",
     "applicationCategory": "SportsApplication",
     "operatingSystem": "iOS, Android",
@@ -49,11 +50,44 @@
       "price": "0",
       "priceCurrency": "AUD"
     },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Holeshot BMX",
-      "url": "https://holeshotbmx.com.au"
-    }
+    "image": "https://holeshotbmx.com.au/og-image.jpg",
+    "screenshot": [
+      "https://holeshotbmx.com.au/screenshots/events-2026-11.jpg",
+      "https://holeshotbmx.com.au/screenshots/leaderboards-2026-11.jpg",
+      "https://holeshotbmx.com.au/screenshots/gate-start-2026-11.jpg"
+    ],
+    "publisher": { "@id": "https://holeshotbmx.com.au/#org" }
+  }
+  </script>
+
+  <!-- Structured Data: Organization + WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://holeshotbmx.com.au/#org",
+        "name": "Holeshot BMX",
+        "url": "https://holeshotbmx.com.au/",
+        "logo": "https://holeshotbmx.com.au/favicon-192.png",
+        "email": "support@holeshotbmx.com.au",
+        "sameAs": [
+          "https://www.instagram.com/holeshotbmxapp/",
+          "https://www.youtube.com/@HoleshotBMX",
+          "https://apps.apple.com/app/holeshot-bmx/id6786330800",
+          "https://play.google.com/store/apps/details?id=com.holeshotbmx.app"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://holeshotbmx.com.au/#website",
+        "name": "Holeshot BMX",
+        "url": "https://holeshotbmx.com.au/",
+        "inLanguage": "en-AU",
+        "publisher": { "@id": "https://holeshotbmx.com.au/#org" }
+      }
+    ]
   }
   </script>
 
@@ -68,7 +102,7 @@
         "name": "What is Holeshot BMX?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Holeshot BMX is a free BMX racing performance tracking app, available now on iPhone and iPad (App Store) and Android (Google Play). It lets riders, parents, and coaches log race and training times, track improvement, manage bike setups, browse hundreds of BMX tracks worldwide, and compete on leaderboards."
+          "text": "Holeshot BMX is a free BMX racing performance tracking app, available now on iPhone and iPad (App Store) and Android (Google Play). It lets riders, parents, and coaches log race and training times, track improvement, manage bike setups, browse more than 700 BMX tracks in 38 countries, and compete on leaderboards."
         }
       },
       {
@@ -83,7 +117,7 @@
         "@type": "Question",
         "name": "Can I find BMX tracks near me?",
         "acceptedAnswer": {
-          "text": "Yes. Holeshot BMX includes a directory of hundreds of BMX tracks across Australia, New Zealand, the United States, the United Kingdom, and more. Each track listing includes GPS location, surface type, gate height, timing system details, access information, and social media links."
+          "text": "Yes. Holeshot BMX includes a directory of more than 700 BMX tracks in 38 countries, including Australia, New Zealand, the United States, Canada, the United Kingdom and Ireland. Each track listing includes GPS location, surface type, gate height, timing system details, access information, and social media links."
         }
       },
       {
@@ -139,7 +173,7 @@
         "name": "How do I find BMX races and events near me?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Open Events in the app to see upcoming BMX race meets, club days and gate practice near you. Events are gathered every few hours from EntryBoss, Sqorz, USA BMX track schedules and club calendars, and riders and clubs can add their own. Each event links to its entry page, can be added to your calendar, and can remind you before entries close. Events cover Australia, New Zealand, the United States, Canada, the UK and Ireland."
+          "text": "Open Events in the app to see upcoming BMX race meets, club days and gate practice near you. Events are gathered every few hours from EntryBoss, Sqorz, PedalPass, USA BMX track schedules and club calendars, and riders and clubs can add their own. Each event links to its entry page, can be added to your calendar, and can remind you before entries close. Events cover Australia, New Zealand, the United States, Canada, the UK and Ireland."
         }
       }
     ]
@@ -557,6 +591,7 @@
     }
     .phone-shell img {
       width: 100%;
+      height: auto;
       border-radius: 24px;
       display: block;
     }
@@ -710,12 +745,12 @@
     Now on iPhone &amp; Android
   </div>
 
-  <img src="logo.png"
+  <img src="logo.png" width="577" height="397"
        alt="Holeshot BMX — BMX Performance Tracking App logo"
        class="hero-logo">
 
   <h1 class="hero-tagline">
-    From Gate<br>to <em>Glory.</em>
+    <span class="sr-only">Holeshot BMX, the BMX racing app: </span>From Gate<br>to <em>Glory.</em>
   </h1>
 
   <p class="hero-sub">
@@ -814,7 +849,7 @@
       <div class="feat-card">
         <div class="feat-icon">📍</div>
         <h3>BMX Track Finder</h3>
-        <p>Browse hundreds of BMX tracks worldwide — USA, UK, Australia, New Zealand, and beyond. Each listing includes GPS, surface type, gate height, UCI certification status, floodlighting, access info, and social links. Covers club tracks through to UCI BMX Supercross venues. Can't find your track? Add it yourself in seconds.</p>
+        <p>Browse more than 700 BMX tracks in 38 countries — USA, UK, Australia, New Zealand, and beyond. Each listing includes GPS, surface type, gate height, UCI certification status, floodlighting, access info, and social links. Covers club tracks through to UCI BMX Supercross venues. Can't find your track? Add it yourself in seconds.</p>
       </div>
       <div class="feat-card">
         <div class="feat-icon">🛠️</div>
@@ -881,7 +916,7 @@
       <div class="phone">
         <div class="phone-shell">
           <div class="notch"></div>
-          <img src="screenshots/session-compare-2026-11.png"
+          <img src="screenshots/session-compare-2026-11.png" width="586" height="922"
                alt="Holeshot BMX session screen with Compare To Personal Best, Race Winner, Class Best, or Fastest in the Meet" loading="lazy">
         </div>
         <p class="phone-lbl">Session Compare</p>
@@ -889,7 +924,7 @@
       <div class="phone">
         <div class="phone-shell">
           <div class="notch"></div>
-          <img src="screenshots/live-race-tracker-2026-11.png"
+          <img src="screenshots/live-race-tracker-2026-11.png" width="588" height="950"
                alt="Holeshot BMX Live Race Tracker showing next race, gate number, and standing against the field during a meet" loading="lazy">
         </div>
         <p class="phone-lbl">Live Race Tracker</p>
@@ -897,7 +932,7 @@
       <div class="phone hero-phone">
         <div class="phone-shell">
           <div class="notch"></div>
-          <img src="screenshots/events-2026-11.jpg"
+          <img src="screenshots/events-2026-11.jpg" width="586" height="1270"
                alt="Holeshot BMX Events list showing upcoming BMX race meets across Australia with entries-closing alerts and how many riders are going" loading="lazy">
         </div>
         <p class="phone-lbl">Events</p>
@@ -905,7 +940,7 @@
       <div class="phone">
         <div class="phone-shell">
           <div class="notch"></div>
-          <img src="screenshots/event-detail-2026-11.jpg"
+          <img src="screenshots/event-detail-2026-11.jpg" width="586" height="1270"
                alt="Holeshot BMX event page for an AusCycling BMX State Series round with Enter on EntryBoss, Going and Entered buttons, Add to calendar and Directions" loading="lazy">
         </div>
         <p class="phone-lbl">Event Details</p>
@@ -913,7 +948,7 @@
       <div class="phone">
         <div class="phone-shell">
           <div class="notch"></div>
-          <img src="screenshots/leaderboards-2026-11.jpg"
+          <img src="screenshots/leaderboards-2026-11.jpg" width="586" height="1234"
                alt="Holeshot BMX lap time leaderboard filtered by wheel size and timing method, with verified times" loading="lazy">
         </div>
         <p class="phone-lbl">Leaderboards</p>
@@ -921,7 +956,7 @@
       <div class="phone">
         <div class="phone-shell">
           <div class="notch"></div>
-          <img src="screenshots/gate-start-2026-11.jpg"
+          <img src="screenshots/gate-start-2026-11.jpg" width="586" height="1228"
                alt="Holeshot BMX Gate Start trainer showing the starting light tree and the starter call: OK riders, random start, riders ready, watch the gate" loading="lazy">
         </div>
         <p class="phone-lbl">Gate Start</p>
@@ -985,7 +1020,7 @@
             <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </summary>
-        <p>Yes. Holeshot BMX includes a worldwide directory of hundreds of BMX tracks — across the USA, UK, Australia, New Zealand, and more. Each listing has GPS, surface type, gate height, access info, and social links. If your local track isn't listed yet, you can add it directly in the app.</p>
+        <p>Yes. Holeshot BMX includes a worldwide directory of more than 700 BMX tracks in 38 countries — across the USA, UK, Australia, New Zealand, and more. Each listing has GPS, surface type, gate height, access info, and social links. If your local track isn't listed yet, you can add it directly in the app.</p>
       </details>
 
       <details class="faq-item">
@@ -1075,7 +1110,7 @@
             <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </summary>
-        <p>Open Events in the app to see upcoming BMX race meets, club days and gate practice near you. Events are gathered every few hours from EntryBoss, Sqorz, USA BMX track schedules and club calendars, and riders and clubs can add their own. Each event links to its entry page, can be added to your calendar, and can remind you before entries close. Events cover Australia, New Zealand, the United States, Canada, the UK and Ireland.</p>
+        <p>Open Events in the app to see upcoming BMX race meets, club days and gate practice near you. Events are gathered every few hours from EntryBoss, Sqorz, PedalPass, USA BMX track schedules and club calendars, and riders and clubs can add their own. Each event links to its entry page, can be added to your calendar, and can remind you before entries close. Events cover Australia, New Zealand, the United States, Canada, the UK and Ireland.</p>
       </details>
 
     </div>
@@ -1107,7 +1142,7 @@
 
 <!-- ══════════════════════════════════════════════════════ FOOTER -->
 <footer>
-  <img src="logo.png" alt="Holeshot BMX app logo">
+  <img src="logo.png" width="577" height="397" alt="Holeshot BMX app logo" loading="lazy">
   <p class="footer-links">
     <a href="https://holeshotbmx.com.au">holeshotbmx.com.au</a>
     &nbsp;·&nbsp;
