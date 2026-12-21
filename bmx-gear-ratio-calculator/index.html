@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMX Gear Ratio &amp; Rollout Calculator (Gear Inches Chart) | Holeshot BMX</title>
+  <meta name="description" content="Free BMX gear ratio calculator: gear inches and rollout for any chainring and sprocket, common 20&quot; BMX ratios, and the typical gear range for every frame size from micro to Pro XXL.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://holeshotbmx.com.au/bmx-gear-ratio-calculator/">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://holeshotbmx.com.au/bmx-gear-ratio-calculator/">
+  <meta property="og:title" content="BMX Gear Ratio &amp; Rollout Calculator (Gear Inches Chart) | Holeshot BMX">
+  <meta property="og:description" content="Free BMX gear ratio calculator: gear inches and rollout for any chainring and sprocket, common 20&quot; BMX ratios, and the typical gear range for every frame size from micro to Pro XXL.">
+  <meta property="og:image" content="https://holeshotbmx.com.au/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Holeshot BMX">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://holeshotbmx.com.au/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/pages.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://holeshotbmx.com.au/"},{"@type":"ListItem","position":2,"name":"BMX gear ratio calculator","item":"https://holeshotbmx.com.au/bmx-gear-ratio-calculator/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"BMX gear ratio calculator","url":"https://holeshotbmx.com.au/bmx-gear-ratio-calculator/","applicationCategory":"SportsApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"AUD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are gear inches on a BMX?","acceptedAnswer":{"@type":"Answer","text":"Gear inches = chainring teeth ÷ sprocket teeth × wheel diameter in inches. On a 20 inch BMX, a 44/16 gear is 44 ÷ 16 × 20 = 55 gear inches. Riders with the same gear inches cover the same distance per pedal turn, whatever the tooth counts."}},{"@type":"Question","name":"What is rollout?","acceptedAnswer":{"@type":"Answer","text":"Rollout is how far the bike travels for one full turn of the cranks: gear inches × π. 55 gear inches is about 172.8 inches, or 4.39 m. Measured with your real tyre, rollout is the most accurate way to compare setups, because tyre size changes the wheel diameter."}},{"@type":"Question","name":"What gear ratio should a BMX racer run?","acceptedAnswer":{"@type":"Answer","text":"It depends on the rider's size, strength and the track. Most adult 20 inch racers run between about 54 and 58 gear inches, juniors less. Lighter gearing helps the gate and short straights; bigger gearing helps long, fast tracks. The table below shows typical ranges by frame size."}},{"@type":"Question","name":"Does a smaller chainring and sprocket change anything?","acceptedAnswer":{"@type":"Answer","text":"Same ratio, same gear inches: 44/16 and 33/12 both give 55 gear inches. Smaller combinations save a little weight and clear obstacles better; bigger ones last longer and run smoother."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/"><img src="/logo.png" width="577" height="397" alt="Holeshot BMX"><span>Holeshot BMX</span></a>
+  <nav aria-label="Site">
+    <a href="/bmx-tracks/">BMX tracks</a>
+    <a href="/bmx-frame-size-chart/">Frame size chart</a>
+    <a href="/bmx-gear-ratio-calculator/" aria-current="page">Gear ratio calculator</a>
+    <a href="/">The app</a>
+  </nav>
+</header>
+<main>
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">BMX gear ratio calculator</li></ol></nav>
+  <h1>BMX gear ratio <em>calculator</em></h1>
+  <p class="lead">Work out gear inches and rollout for any BMX chainring and sprocket, then compare with the typical range for the rider's frame size.</p>
+  <div class="card" id="calc">
+    <div class="calc">
+      <div><label for="cr">Chainring (teeth)</label><input id="cr" type="number" inputmode="numeric" min="20" max="60" value="44"></div>
+      <div><label for="sp">Rear sprocket (teeth)</label><input id="sp" type="number" inputmode="numeric" min="8" max="24" value="16"></div>
+      <div><label for="wh">Wheel</label><select id="wh">
+        <option value="16">16"</option><option value="18">18"</option><option value="20" selected>20"</option><option value="20.75">20" OS20 (20 x 1-3/8 to 1-1/2)</option><option value="24">24" cruiser</option>
+      </select></div>
+    </div>
+    <dl class="calc-out">
+      <div class="fact"><dt>Gear ratio</dt><dd id="o-ratio">2.75</dd></div>
+      <div class="fact"><dt>Gear inches</dt><dd id="o-gi">55.0"</dd></div>
+      <div class="fact"><dt>Rollout</dt><dd id="o-ro">172.8" / 4.39 m</dd></div>
+    </dl>
+    <p class="note" id="o-fit"></p>
+  </div>
+  <h2>Typical gear inches by <em>frame size</em></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Frame size</th><th>Wheel</th><th>Rider height</th><th>Gear inches</th><th>Tip</th></tr></thead>
+    <tbody>
+      <tr><td>Micro Mini 16&quot; Wheels</td><td>16"</td><td>85–110 cm</td><td>34–42"</td><td style="white-space:normal;min-width:240px">Very light gearing on small wheels — focus on balance and a smooth, fast spin.</td></tr>
+      <tr><td>Micro Mini 18&quot; Wheels</td><td>18"</td><td>90–120 cm</td><td>38–44"</td><td style="white-space:normal;min-width:240px">Smaller gearing prioritises cadence — focus on smooth, balanced pedalling.</td></tr>
+      <tr><td>Nano / Grasshopper</td><td>20"</td><td>75–104 cm</td><td>32–40"</td><td style="white-space:normal;min-width:240px">Very light gearing — focus on pedalling rhythm and balance.</td></tr>
+      <tr><td>Micro 20&quot; Wheels</td><td>20"</td><td>104–132 cm</td><td>40–45"</td><td style="white-space:normal;min-width:240px">Light gearing — build a smooth, fast spin out of the gate.</td></tr>
+      <tr><td>Mini</td><td>20"</td><td>110–140 cm</td><td>44–48"</td><td style="white-space:normal;min-width:240px">Keep gear inches in range and focus on gate-start timing and technique.</td></tr>
+      <tr><td>Junior</td><td>20"</td><td>130–145 cm</td><td>46–50"</td><td style="white-space:normal;min-width:240px">Work toward the top of the range as strength increases.</td></tr>
+      <tr><td>Expert</td><td>20"</td><td>137–157 cm</td><td>51–53"</td><td style="white-space:normal;min-width:240px">Many elites stay at 52–53&quot;. Prioritise consistency over pushing big gears.</td></tr>
+      <tr><td>Expert XL</td><td>20"</td><td>147–165 cm</td><td>52–55"</td><td style="white-space:normal;min-width:240px">Transition size — match gear to track length and your power output.</td></tr>
+      <tr><td>Pro (Junior Pro)</td><td>20"</td><td>157–173 cm</td><td>52–55"</td><td style="white-space:normal;min-width:240px">Vary 52–55&quot; by track. Use real tyre circumference for precise rollout.</td></tr>
+      <tr><td>Pro L</td><td>20"</td><td>165–178 cm</td><td>54–57"</td><td style="white-space:normal;min-width:240px">Bigger riders benefit from longer rollout — verify with tyre circumference.</td></tr>
+      <tr><td>Pro XL</td><td>20"</td><td>170–183 cm</td><td>54–58"</td><td style="white-space:normal;min-width:240px">Bigger riders benefit from longer rollout — verify with tyre circumference.</td></tr>
+      <tr><td>Pro XXL</td><td>20"</td><td>178–190 cm</td><td>55–58"</td><td style="white-space:normal;min-width:240px">Longer rollout suits taller, stronger riders. Confirm with real circumference.</td></tr>
+      <tr><td>Pro XXXL</td><td>20"</td><td>185–193 cm</td><td>55–59"</td><td style="white-space:normal;min-width:240px">Longer rollout suits taller, stronger riders. Confirm with real circumference.</td></tr>
+      <tr><td>Pro XXXXL</td><td>20"</td><td>190 cm+</td><td>56–60"</td><td style="white-space:normal;min-width:240px">Specialty size — gearing depends heavily on rider power. Confirm by rollout.</td></tr>
+      <tr><td>Mini Cruiser</td><td>24" cruiser</td><td>120–150 cm</td><td>38–46"</td><td style="white-space:normal;min-width:240px">Lighter gearing on 24&quot; wheels — build pedalling rhythm and cadence before pushing bigger gear inches.</td></tr>
+      <tr><td>Expert XL Cruiser</td><td>24" cruiser</td><td>155–165 cm</td><td>52–55"</td><td style="white-space:normal;min-width:240px">Cruiser gear inches account for the 24&quot; wheel — tune to track and power.</td></tr>
+      <tr><td>Junior Pro / Pro Cruiser</td><td>24" cruiser</td><td>160–178 cm</td><td>53–56"</td><td style="white-space:normal;min-width:240px">Cruiser gear inches account for the 24&quot; wheel — tune to track and power.</td></tr>
+      <tr><td>Pro XL Cruiser</td><td>24" cruiser</td><td>175–188 cm</td><td>55–58"</td><td style="white-space:normal;min-width:240px">Most mainstream adult cruiser. Verify rollout with real circumference.</td></tr>
+      <tr><td>Pro XXL Cruiser</td><td>24" cruiser</td><td>183–190 cm</td><td>55–59"</td><td style="white-space:normal;min-width:240px">Largest common cruiser — longer rollout for strong, tall riders.</td></tr>
+    </tbody>
+  </table></div>
+  <h2>Common 20" BMX <em>gear ratios</em></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Gear</th><th>Ratio</th><th>Gear inches</th><th>Rollout</th></tr></thead>
+    <tbody>
+      <tr><td>36/16</td><td>2.250</td><td>45.0"</td><td>141.4" / 3.59 m</td></tr>
+      <tr><td>28/12</td><td>2.333</td><td>46.7"</td><td>146.6" / 3.72 m</td></tr>
+      <tr><td>38/16</td><td>2.375</td><td>47.5"</td><td>149.2" / 3.79 m</td></tr>
+      <tr><td>40/16</td><td>2.500</td><td>50.0"</td><td>157.1" / 3.99 m</td></tr>
+      <tr><td>25/10</td><td>2.500</td><td>50.0"</td><td>157.1" / 3.99 m</td></tr>
+      <tr><td>33/13</td><td>2.538</td><td>50.8"</td><td>159.5" / 4.05 m</td></tr>
+      <tr><td>41/16</td><td>2.563</td><td>51.3"</td><td>161.0" / 4.09 m</td></tr>
+      <tr><td>36/14</td><td>2.571</td><td>51.4"</td><td>161.6" / 4.10 m</td></tr>
+      <tr><td>39/15</td><td>2.600</td><td>52.0"</td><td>163.4" / 4.15 m</td></tr>
+      <tr><td>42/16</td><td>2.625</td><td>52.5"</td><td>164.9" / 4.19 m</td></tr>
+      <tr><td>43/16</td><td>2.688</td><td>53.8"</td><td>168.9" / 4.29 m</td></tr>
+      <tr><td>44/16</td><td>2.750</td><td>55.0"</td><td>172.8" / 4.39 m</td></tr>
+      <tr><td>42/15</td><td>2.800</td><td>56.0"</td><td>175.9" / 4.47 m</td></tr>
+      <tr><td>45/16</td><td>2.813</td><td>56.3"</td><td>176.7" / 4.49 m</td></tr>
+      <tr><td>43/15</td><td>2.867</td><td>57.3"</td><td>180.1" / 4.57 m</td></tr>
+      <tr><td>44/15</td><td>2.933</td><td>58.7"</td><td>184.3" / 4.68 m</td></tr>
+    </tbody>
+  </table></div>
+  <h2>Gearing <em>questions</em></h2>
+  <h3 style="margin-top:18px">What are gear inches on a BMX?</h3>
+  <p>Gear inches = chainring teeth ÷ sprocket teeth × wheel diameter in inches. On a 20 inch BMX, a 44/16 gear is 44 ÷ 16 × 20 = 55 gear inches. Riders with the same gear inches cover the same distance per pedal turn, whatever the tooth counts.</p>
+  <h3 style="margin-top:18px">What is rollout?</h3>
+  <p>Rollout is how far the bike travels for one full turn of the cranks: gear inches × π. 55 gear inches is about 172.8 inches, or 4.39 m. Measured with your real tyre, rollout is the most accurate way to compare setups, because tyre size changes the wheel diameter.</p>
+  <h3 style="margin-top:18px">What gear ratio should a BMX racer run?</h3>
+  <p>It depends on the rider&#39;s size, strength and the track. Most adult 20 inch racers run between about 54 and 58 gear inches, juniors less. Lighter gearing helps the gate and short straights; bigger gearing helps long, fast tracks. The table below shows typical ranges by frame size.</p>
+  <h3 style="margin-top:18px">Does a smaller chainring and sprocket change anything?</h3>
+  <p>Same ratio, same gear inches: 44/16 and 33/12 both give 55 gear inches. Smaller combinations save a little weight and clear obstacles better; bigger ones last longer and run smoother.</p>
+  <p class="note">The Holeshot BMX app's rollout calculator starts from your own bike and tyre (with real tyre circumference), lists similar gearing combos, and shows which gearing was fastest for you at each track. Sizing a new bike? See the <a href="/bmx-frame-size-chart/">BMX frame size chart</a>.</p>
+  <script>
+  (function () {
+    var R = [{"l":"Micro Mini 16\" Wheels","w":16,"lo":34,"hi":42},{"l":"Micro Mini 18\" Wheels","w":18,"lo":38,"hi":44},{"l":"Nano / Grasshopper","w":20,"lo":32,"hi":40},{"l":"Micro 20\" Wheels","w":20,"lo":40,"hi":45},{"l":"Mini","w":20,"lo":44,"hi":48},{"l":"Junior","w":20,"lo":46,"hi":50},{"l":"Expert","w":20,"lo":51,"hi":53},{"l":"Expert XL","w":20,"lo":52,"hi":55},{"l":"Pro (Junior Pro)","w":20,"lo":52,"hi":55},{"l":"Pro L","w":20,"lo":54,"hi":57},{"l":"Pro XL","w":20,"lo":54,"hi":58},{"l":"Pro XXL","w":20,"lo":55,"hi":58},{"l":"Pro XXXL","w":20,"lo":55,"hi":59},{"l":"Pro XXXXL","w":20,"lo":56,"hi":60},{"l":"Mini Cruiser","w":24,"lo":38,"hi":46},{"l":"Expert XL Cruiser","w":24,"lo":52,"hi":55},{"l":"Junior Pro / Pro Cruiser","w":24,"lo":53,"hi":56},{"l":"Pro XL Cruiser","w":24,"lo":55,"hi":58},{"l":"Pro XXL Cruiser","w":24,"lo":55,"hi":59}];
+    function $(id) { return document.getElementById(id); }
+    function run() {
+      var c = +$('cr').value, s = +$('sp').value, w = +$('wh').value;
+      if (!(c > 0 && s > 0 && w > 0)) return;
+      var ratio = c / s, gi = ratio * w, ro = gi * Math.PI;
+      $('o-ratio').textContent = ratio.toFixed(3);
+      $('o-gi').textContent = gi.toFixed(1) + '"';
+      $('o-ro').textContent = ro.toFixed(1) + '" / ' + (ro * 0.0254).toFixed(2) + ' m';
+      var wn = Math.floor(w), fit = R.filter(function (r) { return r.w === (wn === 20 ? 20 : wn) && gi >= r.lo && gi <= r.hi; }).map(function (r) { return r.l; });
+      $('o-fit').textContent = fit.length ? 'In the typical range for: ' + fit.join(', ') + '.' : 'Outside the typical ranges in the table below for this wheel size.';
+    }
+    ['cr', 'sp', 'wh'].forEach(function (id) { $(id).addEventListener('input', run); });
+    run();
+  })();
+  </script>
+  <section class="cta">
+    <h2>Track every lap with <em>Holeshot BMX</em></h2>
+    <p>Log your gate and lap times, import Sqorz results, find events and compare your bike setups. Free on iPhone and Android.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/holeshot-bmx/id6786330800" rel="noopener"><small>Download on the</small><strong>App Store</strong></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.holeshotbmx.app" rel="noopener"><small>Get it on</small><strong>Google Play</strong></a>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="footer-links">
+    <a href="/">Holeshot BMX app</a>
+    <a href="/bmx-tracks/">BMX tracks</a>
+    <a href="/bmx-frame-size-chart/">Frame size chart</a>
+    <a href="/bmx-gear-ratio-calculator/">Gear ratio calculator</a>
+    <a href="/support/">Support</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <a href="/terms/">Terms of Service</a>
+    <a href="https://www.instagram.com/holeshotbmxapp/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.youtube.com/@HoleshotBMX" target="_blank" rel="noopener">YouTube</a>
+  </p>
+  <p>© 2026 Holeshot BMX</p>
+</footer>
+</body>
+</html>
