@@ -1,0 +1,41 @@
+# Holeshot BMX
+
+> Holeshot BMX is a free BMX racing app for riders, parents and coaches, on iPhone, iPad and Android. It logs gate and lap times, imports Sqorz race and training results, lists BMX events and more than 700 BMX tracks in 38 countries, tracks bike setups and gearing, and has leaderboards by age group, sex and wheel size. Made in Australia.
+
+- App Store (iPhone and iPad): https://apps.apple.com/app/holeshot-bmx/id6786330800
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.holeshotbmx.app
+- Price: free to download. A free trial covers up to 4 riders with full history. After the trial the free plan keeps 1 rider with limited session history. Paid plans (monthly or yearly): Single (1 rider), Family (up to 3 riders), Large Family (up to 6 riders), Coach (unlimited riders).
+- Who it's for: BMX racers of every age (from 16" micro minis to 24" cruisers), parents managing several riders, and club coaches.
+- Where: used worldwide. Events cover Australia, New Zealand, the United States, Canada, the United Kingdom and Ireland, plus Sqorz clubs elsewhere.
+
+## Features
+
+- Lap timer and session log: gate, section and full-lap times for every run, by stopwatch or typed in, saved against the track and bike used.
+- Personal bests and race analysis: compare any run with your PB, the race winner, the class best or the fastest rider at the meet, section by section. Gate stats show wins, holeshots and PBs from each gate number.
+- Sqorz import: paste a Sqorz event link or browse a club's meets; every moto, semi and final comes in with times, gate and place. Training sessions import from a transponder code, the app can find a transponder from a rider's name, and on gate nights Sqorz training laps appear live.
+- Live race tracker: next moto and gate number during a meet, the line-up, and results saved automatically.
+- BMX events near you: race meets, club days and gate practice from EntryBoss, Sqorz, PedalPass, USA BMX and club calendars, updated every few hours. Filter by distance and date, enter, add to calendar, get a reminder before entries close. Events can be added by pasting a club's Facebook post.
+- Gate Start Trainer: real BMX gate sequence (starter's call, random delay, beeps and light tree) with timed starts, plus a Reaction Drill that measures reaction time in milliseconds and catches false starts.
+- BMX track finder: more than 700 tracks with GPS, surface, gate height, UCI status, lighting, access info and social links. Users can add missing tracks.
+- BMX shops and coaches: BMX shops, bike shops and coaches listed next to the tracks near them.
+- Bike setup and rollout: frame geometry, gearing, cranks and tyres, versioned over time; maker-specific frame size names; rollout calculator; which gearing, tyre and pressure was fastest at a track.
+- Setup recommendations: frame size, gear range and crank length from a rider's height, inseam, age and level, with a nudge when a rider is outgrowing their frame.
+- Leaderboards by track, age group, sex and wheel size.
+- Goals and weekly streak, Practice Race Manager (run motos with mates), tyre pressure and weather per session, Season wrap-up (a rider's year on one shareable card).
+- Rider sharing: invite a co-parent or coach by email with chosen permissions.
+
+## Pages
+
+- [Home and FAQ](https://holeshotbmx.com.au/): features, screenshots and common questions
+- [BMX tracks directory](https://holeshotbmx.com.au/bmx-tracks/): every public BMX track by country and state, with a page per track (address, map, track details, club links, upcoming events, nearby BMX shops). Rebuilt daily from the app's data.
+- [BMX frame size chart](https://holeshotbmx.com.au/bmx-frame-size-chart/): top tube and rider height for every BMX race frame size, 16" to 24" cruiser
+- [BMX gear ratio calculator](https://holeshotbmx.com.au/bmx-gear-ratio-calculator/): gear inches and rollout for any chainring and sprocket, with typical ranges by frame size
+- [Support](https://holeshotbmx.com.au/support/): help, data deletion and account removal
+- [Privacy Policy](https://holeshotbmx.com.au/privacy/)
+- [Terms of Service](https://holeshotbmx.com.au/terms/)
+
+## Contact
+
+- Support: support@holeshotbmx.com.au
+- Instagram: https://www.instagram.com/holeshotbmxapp/
+- YouTube (walkthrough videos): https://www.youtube.com/@HoleshotBMX

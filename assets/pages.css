@@ -1,0 +1,133 @@
+/* Shared styles for the generated BMX track pages and guides
+   (scripts/build-pages.mjs). The home, support and legal pages keep their own
+   inline styles. */
+:root {
+  --bg: #0D1116;
+  --orange: #FF6A00;
+  --orange-lt: #ff8c3a;
+  --teal: #18B2A6;
+  --white: #FFFFFF;
+  --text: rgba(255,255,255,0.82);
+  --muted: rgba(255,255,255,0.55);
+  --card-bg: rgba(255,255,255,0.04);
+  --card-bd: rgba(255,255,255,0.09);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a { color: var(--teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* header */
+.site-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  max-width: 1080px; margin: 0 auto; padding: 18px 20px;
+}
+.site-header .brand { display: flex; align-items: center; gap: 10px; color: var(--white); font-weight: 600; }
+.site-header .brand img { height: 36px; width: auto; }
+.site-header nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; }
+.site-header nav a { color: var(--muted); }
+.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--white); text-decoration: none; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 8px 20px 56px; }
+
+.crumbs { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.crumbs li + li::before { content: '›'; margin-right: 6px; color: var(--muted); }
+.crumbs a { color: var(--muted); }
+
+h1, h2, h3 {
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  color: var(--white);
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+h1 { font-size: clamp(34px, 6vw, 52px); font-weight: 800; text-transform: uppercase; margin-bottom: 10px; }
+h1 em, h2 em { font-style: normal; color: var(--orange); }
+h2 { font-size: clamp(24px, 4vw, 30px); font-weight: 800; text-transform: uppercase; margin: 40px 0 14px; }
+h3 { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.lead { font-size: 17px; color: var(--text); max-width: 760px; margin-bottom: 8px; }
+.sub { color: var(--muted); font-size: 15px; }
+p + p { margin-top: 10px; }
+
+.hero-row { display: flex; gap: 22px; align-items: flex-start; }
+.hero-row .logo-tile {
+  flex: 0 0 auto; width: 96px; height: 96px; border-radius: 18px;
+  background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+.hero-row .logo-tile img { width: 100%; height: 100%; object-fit: contain; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 8px; }
+.fact { background: var(--card-bg); border: 1px solid var(--card-bd); border-radius: 12px; padding: 12px 14px; }
+.fact dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.fact dd { color: var(--white); font-weight: 600; }
+
+.card { background: var(--card-bg); border: 1px solid var(--card-bd); border-radius: 14px; padding: 16px 18px; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.pill {
+  display: inline-block; padding: 7px 14px; border-radius: 999px;
+  border: 1px solid var(--card-bd); background: var(--card-bg); color: var(--white); font-size: 14px;
+}
+.pill:hover { border-color: var(--teal); text-decoration: none; }
+
+.list { list-style: none; display: grid; gap: 10px; }
+.list li { background: var(--card-bg); border: 1px solid var(--card-bd); border-radius: 12px; padding: 12px 16px; }
+.list .name { color: var(--white); font-weight: 600; overflow-wrap: anywhere; }
+.list .meta { color: var(--muted); font-size: 14px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.tag {
+  display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; margin-left: 6px;
+  background: rgba(24,178,166,0.14); color: var(--teal); vertical-align: 2px;
+}
+
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--card-bd); border-radius: 12px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--card-bd); white-space: nowrap; }
+th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+td:first-child { color: var(--white); font-weight: 600; }
+
+.calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; align-items: end; }
+.calc label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.calc input, .calc select {
+  width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--card-bd);
+  background: rgba(255,255,255,0.06); color: var(--white); font: inherit;
+}
+.calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 14px; }
+.calc-out .fact dd { font-size: 22px; }
+
+.cta {
+  margin-top: 48px; padding: 26px; border-radius: 18px; text-align: center;
+  background: linear-gradient(135deg, rgba(255,106,0,0.14), rgba(24,178,166,0.10));
+  border: 1px solid var(--card-bd);
+}
+.cta h2 { margin-top: 0; }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 16px; }
+.store {
+  display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.15;
+  background: #000; color: #fff; border: 1px solid rgba(255,255,255,0.35); border-radius: 10px;
+  padding: 8px 16px; min-width: 160px;
+}
+.store small { font-size: 11px; opacity: 0.8; }
+.store strong { font-size: 18px; }
+.store:hover { text-decoration: none; border-color: #fff; }
+.note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+
+footer { border-top: 1px solid var(--card-bd); padding: 26px 20px 34px; text-align: center; font-size: 14px; color: var(--muted); }
+footer .footer-links { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: center; margin-bottom: 8px; }
+footer a { color: var(--muted); }
+
+@media (max-width: 560px) {
+  .site-header { flex-direction: column; align-items: flex-start; }
+  .hero-row { flex-direction: column; }
+  .hero-row .logo-tile { width: 72px; height: 72px; }
+}
